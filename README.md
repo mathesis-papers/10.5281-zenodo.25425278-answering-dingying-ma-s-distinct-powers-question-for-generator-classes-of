@@ -5,13 +5,15 @@
 Using transversals of Latin arrays, we answer affirmatively Dingying Ma's open question on classes of size four (Remark 2.2, p. 3 and Section 9, p. 16 of arXiv:2611.13582v1). Let A be an n-element subset of a finite group with no elements of orders 2 through n+1. If at most seven members of A generate any one cyclic subgroup, we can order them so that a₁, a₂², …, aₙⁿ are distinct. In particular, this settles the seven-element case of Sun's conjecture for finite groups.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25425279](https://doi.org/10.5281/zenodo.25425279)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25425278](https://doi.org/10.5281/zenodo.25425278)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [ma-2026-distinct-powers-four](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ma-2026-distinct-powers-four?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Answering Dingying Ma's distinct-powers question for generator classes of size at most seven. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ma-2026-distinct-powers-four?version=2
+Haobo Ma, Wenlin Zhang (2026). Answering Dingying Ma's distinct-powers question for generator classes of size at most seven. Mathesis, version 2. https://doi.org/10.5281/zenodo.25425279
 
 ## Statement progress
 
