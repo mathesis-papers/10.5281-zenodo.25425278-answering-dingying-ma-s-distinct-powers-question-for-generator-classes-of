@@ -1,0 +1,24 @@
+{
+  "id": "ma-2026-distinct-powers-four",
+  "revision": 2,
+  "problem_ids": [
+    "ma-2026-distinct-powers-four",
+    "ma-2026-distinct-powers-seven"
+  ],
+  "topic": "Distinct powers in finite groups with generator classes of size at most seven",
+  "title": "Answering Dingying Ma's distinct-powers question for generator classes of size at most seven",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Using transversals of Latin arrays, we answer affirmatively Dingying Ma's open question on classes of size four (Remark 2.2, p. 3 and Section 9, p. 16 of arXiv:2611.13582v1). Let A be an n-element subset of a finite group with no elements of orders 2 through n+1. If at most seven members of A generate any one cyclic subgroup, we can order them so that a₁, a₂², …, aₙⁿ are distinct. In particular, this settles the seven-element case of Sun's conjecture for finite groups.",
+  "summary": "A small product set forces the two factors into cosets of a common subgroup. Explicit cyclic matchings and difference multiplicities then give distinct powers for classes of size at most seven. The Lean declarations cover the bound four for arbitrary n and all seven-element subsets. The general bound seven has a written proof.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/FiniteGroups/SubsetProducts/MaDistinctPowersFour.lean"
+}

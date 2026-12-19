@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:ma-2026-distinct-powers-four:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/FiniteGroups/SubsetProducts/MaDistinctPowersFour.lean"
+      },
+      "lineage": "collected:ma-2026-distinct-powers-four:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ma-2026-distinct-powers-four",
+      "scope": "in_scope",
+      "statement": "Let $n\\ge1$, let $G$ be a finite group with no elements of orders $2,\\ldots,n+1$, and let $A\\subseteq G$ have size $n$. If each generator class in $A$ has at most seven elements, there is an enumeration $a_1,\\ldots,a_n$ of $A$ for which $a_1,a_2^2,\\ldots,a_n^n$ are pairwise distinct.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Answering Dingying Ma's distinct-powers question for generator classes of size at most seven",
+      "toolchain": null,
+      "version": 2,
+      "work": "ma-2026-distinct-powers-four"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:ma-2026-distinct-powers-four:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/FiniteGroups/SubsetProducts/MaDistinctPowersFour.lean"
+      },
+      "lineage": "collected:ma-2026-distinct-powers-four:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ma-2026-distinct-powers-four",
+      "scope": "in_scope",
+      "statement": "The bound three in Ma's Theorem~1.1 can be replaced by four. Sun's conjecture holds for all seven-element subsets of finite groups under the exclusion of orders two through eight.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Answering Dingying Ma's distinct-powers question for generator classes of size at most seven",
+      "toolchain": null,
+      "version": 2,
+      "work": "ma-2026-distinct-powers-four"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:ma-2026-distinct-powers-four:2:s3",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/FiniteGroups/SubsetProducts/MaDistinctPowersFour.lean"
+      },
+      "lineage": "collected:ma-2026-distinct-powers-four:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ma-2026-distinct-powers-four",
+      "scope": "in_scope",
+      "statement": "Suppose $|B|=|U|=k>0$ and $|BU|<3k/2$. Then $H=B/B=U/U$ is a subgroup of order $|BU|$, and $B,U$ lie in cosets of $H$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Answering Dingying Ma's distinct-powers question for generator classes of size at most seven",
+      "toolchain": null,
+      "version": 2,
+      "work": "ma-2026-distinct-powers-four"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:ma-2026-distinct-powers-four:2:s4",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/FiniteGroups/SubsetProducts/MaDistinctPowersFour.lean"
+      },
+      "lineage": "collected:ma-2026-distinct-powers-four:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ma-2026-distinct-powers-four",
+      "scope": "in_scope",
+      "statement": "Let $3\\le k\\le7$ and let $B,U$ be $k$-element subsets of an abelian group $K$. Suppose a homomorphism to a finite cyclic group is injective on $B$. The array $(bu)_{b\\in B,u\\in U}$ has no rainbow transversal if and only if $k$ is even and $B,U$ are cosets of the same subgroup of order $k$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Answering Dingying Ma's distinct-powers question for generator classes of size at most seven",
+      "toolchain": null,
+      "version": 2,
+      "work": "ma-2026-distinct-powers-four"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:ma-2026-distinct-powers-four:2:s5",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/FiniteGroups/SubsetProducts/MaDistinctPowersFour.lean"
+      },
+      "lineage": "collected:ma-2026-distinct-powers-four:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ma-2026-distinct-powers-four",
+      "scope": "in_scope",
+      "statement": "Let $m>1$ have all prime divisors greater than $n+1$. Let $B$ be a block of $k$ consecutive integers in $[1,n]$, where $3\\le k\\le7$. For any $k$ distinct units modulo $m$, one can assign the exponents in $B$ bijectively to the units so that the products are distinct modulo $m$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Answering Dingying Ma's distinct-powers question for generator classes of size at most seven",
+      "toolchain": null,
+      "version": 2,
+      "work": "ma-2026-distinct-powers-four"
+    }
+  ]
+}

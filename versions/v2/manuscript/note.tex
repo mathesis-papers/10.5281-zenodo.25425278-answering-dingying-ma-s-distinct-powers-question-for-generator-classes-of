@@ -1,0 +1,118 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{1em}
+\hypersetup{pdftitle={Answering Dingying Ma's distinct-powers question for generator classes of size at most seven},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Finite groups; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Answering Dingying Ma's distinct-powers question for generator classes of size at most seven}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Using transversals of Latin arrays, we answer affirmatively Dingying Ma's open question on classes of size four \cite[Remark~2.2, p.~3 and \S9, p.~16]{ma} (arXiv:2611.13582v1). Let $A$ be an $n$-element subset of a finite group with no elements of orders $2,\ldots,n+1$. If at most seven members of $A$ generate any one cyclic subgroup, we can order them so that $a_1,a_2^2,\ldots,a_n^n$ are distinct. In particular, this settles the seven-element case of Sun's conjecture for finite groups.
+\end{abstract}
+
+\section{Distinct powers}
+Sun \cite[Conjecture~4.1]{sun} conjectured the conclusion below for arbitrary groups without a bound on the number of generators in a class. Call two elements of $A$ equivalent when they generate the same cyclic subgroup, and call the equivalence classes \emph{generator classes}. For finite groups, Ma \cite[Theorems~1.1--1.4]{ma} proved the result for classes of size at most three and for all subsets of size at most six. We extend the class bound to seven.
+
+\begin{theorem}\label{thm}
+Let $n\ge1$, let $G$ be a finite group with no elements of orders $2,\ldots,n+1$, and let $A\subseteq G$ have size $n$. If each generator class in $A$ has at most seven elements, there is an enumeration $a_1,\ldots,a_n$ of $A$ for which $a_1,a_2^2,\ldots,a_n^n$ are pairwise distinct.
+\end{theorem}
+
+\begin{corollary}\label{cor}
+The bound three in Ma's Theorem~1.1 can be replaced by four. Sun's conjecture holds for all seven-element subsets of finite groups under the exclusion of orders two through eight.
+\end{corollary}
+\begin{proof}
+In the first case every class has size at most four. In the second every class has size at most $|A|=7$. Both satisfy Theorem~\ref{thm}.
+\end{proof}
+
+Ma's Remark~2.2 illustrates the obstacle. Assigning $4,5,6,7$ to the multiset $1,1,1,-1$ modulo $11$ always causes a collision, since negation pairs the four exponents. Reducing generator coordinates modulo a prime can produce repetitions of this kind. We keep the coordinates distinct modulo the full subgroup order. This gives a Latin array, and a bound on its number of symbols forces a particularly simple obstruction.
+
+\section{Small product arrays}
+A Latin array has no repeated symbol within a row or column. A rainbow transversal takes one entry in each row and column with all symbols distinct. For subsets $B,U$ of an abelian group $K$, write $BU=\{bu:b\in B,u\in U\}$ and $B/B=\{b/b':b,b'\in B\}$.
+
+\begin{lemma}\label{small}
+Suppose $|B|=|U|=k>0$ and $|BU|<3k/2$. Then $H=B/B=U/U$ is a subgroup of order $|BU|$, and $B,U$ lie in cosets of $H$.
+\end{lemma}
+\begin{proof}
+For $b,b'\in B$, the sets $bU,b'U$ meet in at least $2k-|BU|>k/2$ elements. Hence every $h\in B/B$ satisfies $|hU\cap U|>k/2$, giving $B/B\subseteq U/U$. Interchanging the sets gives equality. For $h,h'$ in the common set $H$, the two intersections with $U$ overlap, so $h/h'\in U/U$. Thus $H$ is a subgroup.
+
+Fix $b_0\in B,u_0\in U$. Then $B\subseteq b_0H$ and $U\subseteq u_0H$. Counting ordered pairs of $U$ by their ratio gives $k^2=\sum_{h\in H}|hU\cap U|>|H|k/2$. For each $h\in H$, the sets $B/b_0$ and $h(U/u_0)^{-1}$ in $H$ therefore intersect. Hence $BU=b_0u_0H$.
+\end{proof}
+
+\begin{proposition}\label{array}
+Let $3\le k\le7$ and let $B,U$ be $k$-element subsets of an abelian group $K$. Suppose a homomorphism to a finite cyclic group is injective on $B$. The array $(bu)_{b\in B,u\in U}$ has no rainbow transversal if and only if $k$ is even and $B,U$ are cosets of the same subgroup of order $k$.
+\end{proposition}
+\begin{proof}
+The array is Latin by cancellation. By Best et al.\ \cite[\S4, Table~1]{best}, orders three and seven always admit a rainbow transversal. In orders four, five and six, a transversal-free array has at most five, six and eight symbols, respectively. Thus if no transversal exists, Lemma~\ref{small} applies. Put $d=|H|=|BU|$. The image of $H$ has order at least $k$ by injectivity on $B/b_0$, where $b_0\in B$. As $k>d/2$, this order must equal $d$. Hence $H$ is cyclic.
+
+Translate the two cosets separately to $H$ and use additive coordinates in $\mathbb Z/d\mathbb Z$. We seek a matching with distinct sums. If $d$ is odd, the sets are either both full or both missing one point. In the latter case translate the missing points to zero. Pair equal entries, since doubling is injective. For $(k,d)=(5,6)$ the sets can again be translated to omit zero. Pair $1,2,3,4,5$ with $1,3,4,2,5$ respectively, obtaining $2,5,1,0,4$ modulo six.
+
+For $(k,d)=(6,8)$ translate each omitted pair to $\{0,i\}$ with $1\le i\le4$ by choosing the starting point on the shorter arc. Write $S_i=(\mathbb Z/8\mathbb Z)\setminus\{0,i\}$. Interchange the two sets if necessary. For $i\le j$, pair the increasing list of $S_i$ with the digits in entry $(i,j)$ below. Each entry lists $S_j$ and gives six different sums modulo eight.
+\[
+\begin{array}{c|cccc}
+ i\backslash j &1&2&3&4\\\hline
+1&245673&135746&124567&123567\\
+2&&134675&142675&125367\\
+3&&&145726&135267\\
+4&&&&125637
+\end{array}
+\]
+Only $d=k$ even remains, forcing both original sets to be whole cosets. Conversely, in that case the homomorphism embeds the common subgroup, so it is cyclic. In additive coordinates the sum of all $k$ residues is $k/2$ modulo $k$. Any matching uses each residue twice across its two lists, so the sum of its outputs is zero. The outputs cannot be distinct.
+\end{proof}
+
+\section{Consecutive blocks and allocation}
+\begin{lemma}\label{block}
+Let $m>1$ have all prime divisors greater than $n+1$. Let $B$ be a block of $k$ consecutive integers in $[1,n]$, where $3\le k\le7$. For any $k$ distinct units modulo $m$, one can assign the exponents in $B$ bijectively to the units so that the products are distinct modulo $m$.
+\end{lemma}
+\begin{proof}
+Use $K=(\mathbb Z/m\mathbb Z)^\times$. Reduction modulo any prime $p\mid m$ maps $K$ into the cyclic group $\mathbb F_p^\times$ and is injective on $B$ since $p>n$. By Proposition~\ref{array} it suffices for $k=4,6$ to rule out a multiplicative coset $B$ of size $k$.
+
+In these cases $m\ge 2k-1$, since the least possible prime divisor is at least seven or eleven, respectively. Among ordered differences of distinct elements of $B$ modulo $m$, the residues $\pm j$ each occur $k-j$ times for $1\le j<k$. Thus $\pm1$ are the only differences of multiplicity $k-1$ (compare \cite[proof of Lemma~3.1]{gmo}). Every unit $v$ with $vB=B$ preserves these multiplicities, so $v=v\cdot1=\pm1$. A coset would have at least $k$ such multipliers.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm}]
+Every prime dividing the order $m$ of a nonidentity element occurs as an element order, so it exceeds $n+1$. Raising an element to any power from $1$ through $n$ therefore preserves its generated subgroup, also for the identity. Powers from different classes cannot collide. Farrokhi \cite{far} observed this separation. We use Ma's allocation \cite[proof of Theorem~1.1]{ma}.
+
+Choose a generator $g$ of the common subgroup of a class of size at least two. Its members are $g^u$ with distinct units $u$ modulo $m=|g|$. Assigning exponent $r$ gives coordinate $ru$ modulo $m$. For the $q$ classes of size two, reserve the disjoint pairs $(i,n+1-i)$ for $1\le i\le q$, possible since $2q\le n$. If both assignments of a pair $r<s$ to $u,v$ fail, then $ru=sv$ and $rv=su$ modulo $m$. Cancelling units gives $r^2=s^2$, impossible since $s-r$ and $s+r=n+1$ are positive and smaller than every prime divisor of $m$.
+
+Partition the remaining interval $[q+1,n-q]$ into consecutive blocks of the remaining class sizes, which sum to $n-2q$. Give each singleton its exponent and apply Lemma~\ref{block} to every larger block. This uses every exponent exactly once and avoids all collisions.
+\end{proof}
+
+\paragraph{Scope.}
+Theorem~\ref{thm} recovers Ma's Theorems~1.1--1.4. For $n\ge8$ it leaves subsets with a class larger than seven untreated. In Lean,
+\href{https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/FiniteGroups/SubsetProducts/MaDistinctPowersFour.lean}{\texttt{MaDistinctPowersFour.result}}
+proves the first assertion of Corollary~\ref{cor} for every $n$, and
+\href{https://github.com/the-omega-institute/trureturing/blob/34d48b5e4a983719246581137825d3dfd8d0a45c/D5/S3/FiniteGroups/SubsetProducts/MaDistinctPowersSeven.lean}{\texttt{MaDistinctPowersSeven.result}}
+proves the second. Both use the position plus one as exponent with positions starting at zero. The general bound seven and the product-array criterion have written proofs above. The accompanying checker verifies the cyclic matchings in Proposition~\ref{array}.
+
+\begin{thebibliography}{9}
+\bibitem{best} D. Best, K. Hendrey, I. M. Wanless, T. E. Wilson and D. R. Wood, \emph{Transversals in Latin arrays with many distinct symbols}, J. Combin. Des. \textbf{26} (2018), 84--96. \href{https://arxiv.org/abs/1612.09443v1}{arXiv:1612.09443v1}. \href{https://doi.org/10.1002/jcd.21566}{doi:10.1002/jcd.21566}.
+\bibitem{far} M. Farrokhi D. G., \href{https://mathoverflow.net/questions/316921#comment791685_316921}{comment on Z.-W. Sun's MathOverflow question 316921}, 8 December 2018.
+\bibitem{gmo} D. J. Grynkiewicz, E. Marchan and O. Ordaz, \emph{Representation of finite abelian group elements by subsequence sums}, arXiv:0806.0309v1 (2008). \url{https://arxiv.org/abs/0806.0309v1}.
+\bibitem{ma} Dingying Ma, \emph{On Distinct Powers in Finite Groups}, arXiv:2611.13582v1, 10 November 2026. \href{https://doi.org/10.48550/arXiv.2611.13582}{doi:10.48550/arXiv.2611.13582}.
+\bibitem{sun} Zhi-Wei Sun, \emph{On permutations of $\{1,\ldots,n\}$ and related topics}, J. Algebraic Combin. \textbf{54} (2021), 893--912. \href{https://doi.org/10.1007/s10801-021-01028-8}{doi:10.1007/s10801-021-01028-8}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

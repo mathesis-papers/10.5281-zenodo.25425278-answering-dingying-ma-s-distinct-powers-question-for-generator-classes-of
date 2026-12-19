@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Answering Dingying Ma's distinct-powers question for generator classes of size at most seven"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/ma-2026-distinct-powers-four?version=2"
+license: "CC-BY-4.0"

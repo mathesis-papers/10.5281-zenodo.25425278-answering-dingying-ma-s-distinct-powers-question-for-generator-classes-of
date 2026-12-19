@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 64575,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "e31876efe002a8b9bec0aed138c7d2b761f65b69ed01319536cf8c67eec92b58",
+      "sha256": "e31876efe002a8b9bec0aed138c7d2b761f65b69ed01319536cf8c67eec92b58"
+    },
+    "source": {
+      "bytes": 7863,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "81999ee154735baff6953d70a2ce84932b67b16e327340651f74cdd11f7f3ad7",
+      "sha256": "81999ee154735baff6953d70a2ce84932b67b16e327340651f74cdd11f7f3ad7"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Using transversals of Latin arrays, we answer affirmatively Dingying Ma's open question on classes of size four (Remark 2.2, p. 3 and Section 9, p. 16 of arXiv:2611.13582v1). Let A be an n-element subset of a finite group with no elements of orders 2 through n+1. If at most seven members of A generate any one cyclic subgroup, we can order them so that a₁, a₂², …, aₙⁿ are distinct. In particular, this settles the seven-element case of Sun's conjecture for finite groups.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/63b025c1ec4b0af76a3f9fa50ef642af16f8d1bf/D5/S3/FiniteGroups/SubsetProducts/MaDistinctPowersFour.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 64575,
+      "sha256": "e31876efe002a8b9bec0aed138c7d2b761f65b69ed01319536cf8c67eec92b58",
+      "url": "/api/v1/collected-papers/ma-2026-distinct-powers-four/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T18:02:15.727754687Z",
+    "record": "ma-2026-distinct-powers-four",
+    "repository_name": "10.5281-zenodo.25425278-answering-dingying-ma-s-distinct-powers-question-for-generator-classes-of",
+    "source": {
+      "bytes": 7863,
+      "sha256": "81999ee154735baff6953d70a2ce84932b67b16e327340651f74cdd11f7f3ad7",
+      "url": "/api/v1/collected-papers/ma-2026-distinct-powers-four/files/source?version=2"
+    },
+    "title": "Answering Dingying Ma's distinct-powers question for generator classes of size at most seven",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T18:02:15.727754687Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "ma-2026-distinct-powers-four"
+  }
+}
